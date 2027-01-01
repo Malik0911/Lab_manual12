@@ -1,0 +1,8 @@
+Task 1: Defect log template (compare these examples with the LMS-provided source)
+1. Incorrect boundary grade | Cause: wrong comparison | Fix: correct >= / < condition | Logical
+2. Incorrect average | Cause: integer division | Fix: use double arithmetic | Logical
+3. Invalid input crash | Cause: missing validation | Fix: check input state | Runtime
+4. Array index error | Cause: loop uses <= size | Fix: use index < size | Runtime
+5. Incorrect maximum | Cause: poor initial value | Fix: initialize from first valid element | Logical
+
+IMPORTANT: The manual says the actual five-defect marks program is supplied on LMS; it is not included in this PDF. Verify this log against that program.
